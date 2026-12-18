@@ -11,7 +11,9 @@ Built with real modern web technology — not a single HTML file:
   and a halo ring
 - **Framer Motion** — loader, staggered headline reveal, scroll parallax,
   scroll progress bar and reveal-on-scroll sections
-- **next/image** + **next/font** (Fraunces + Manrope) for fast images and type
+- **next/image** + **next/font/local** for fast images and self-hosted type.
+  The Fraunces and Manrope Latin variable fonts from Google Fonts are bundled
+  in `app/fonts/` with their SIL Open Font Licenses, so builds do not fetch them.
 
 ## Run it
 

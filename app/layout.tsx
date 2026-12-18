@@ -1,18 +1,20 @@
 import type { Metadata } from "next";
-import { Fraunces, Manrope } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
-const display = Fraunces({
-  subsets: ["latin"],
+const display = localFont({
+  src: [
+    { path: "./fonts/fraunces-normal.woff2", weight: "400 700", style: "normal" },
+    { path: "./fonts/fraunces-italic.woff2", weight: "400 700", style: "italic" },
+  ],
   variable: "--font-display",
-  weight: ["400", "500", "600", "700"],
-  style: ["normal", "italic"],
+  adjustFontFallback: "Times New Roman",
 });
 
-const body = Manrope({
-  subsets: ["latin"],
+const body = localFont({
+  src: "./fonts/manrope-normal.woff2",
   variable: "--font-body",
-  weight: ["400", "500", "600", "700", "800"],
+  weight: "400 800",
 });
 
 const siteUrl =
